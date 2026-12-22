@@ -95,21 +95,21 @@
           <rect x="0" y="0" width="250" height="8" fill="white" rx="5" />
         </mask>
         
-        <rect mask="url(#languages-rect-mask)" data-testid="lang-progress" x="0" y="0" width="158.99" height="8" fill="#00A2FF" />
+        <rect mask="url(#languages-rect-mask)" data-testid="lang-progress" x="0" y="0" width="166.07" height="8" fill="#00A2FF" />
       
-        <rect mask="url(#languages-rect-mask)" data-testid="lang-progress" x="158.99" y="0" width="45.76" height="8" fill="#3572A5" />
+        <rect mask="url(#languages-rect-mask)" data-testid="lang-progress" x="166.07" y="0" width="42.42" height="8" fill="#3572A5" />
       
-        <rect mask="url(#languages-rect-mask)" data-testid="lang-progress" x="204.75" y="0" width="22.11" height="8" fill="#000080" />
+        <rect mask="url(#languages-rect-mask)" data-testid="lang-progress" x="208.49" y="0" width="20.28" height="8" fill="#000080" />
       
-        <rect mask="url(#languages-rect-mask)" data-testid="lang-progress" x="226.86" y="0" width="14.62" height="8" fill="#f1e05a" />
+        <rect mask="url(#languages-rect-mask)" data-testid="lang-progress" x="228.77" y="0" width="13.41" height="8" fill="#f1e05a" />
       
-        <rect mask="url(#languages-rect-mask)" data-testid="lang-progress" x="241.48000000000002" y="0" width="13.15" height="8" fill="#A97BFF" />
+        <rect mask="url(#languages-rect-mask)" data-testid="lang-progress" x="242.18" y="0" width="12.89" height="8" fill="#A97BFF" />
       
-        <rect mask="url(#languages-rect-mask)" data-testid="lang-progress" x="244.63000000000002" y="0" width="12.29" height="8" fill="#f34b7d" />
+        <rect mask="url(#languages-rect-mask)" data-testid="lang-progress" x="245.07" y="0" width="12.1" height="8" fill="#f34b7d" />
       
-        <rect mask="url(#languages-rect-mask)" data-testid="lang-progress" x="246.92000000000002" y="0" width="11.69" height="8" fill="#DA5B0B" />
+        <rect mask="url(#languages-rect-mask)" data-testid="lang-progress" x="247.17" y="0" width="11.55" height="8" fill="#DA5B0B" />
       
-        <rect mask="url(#languages-rect-mask)" data-testid="lang-progress" x="248.61" y="0" width="11.39" height="8" fill="#198CE7" />
+        <rect mask="url(#languages-rect-mask)" data-testid="lang-progress" x="248.72" y="0" width="11.27" height="8" fill="#198CE7" />
       
       
     <g transform="translate(0, 25)">
@@ -117,56 +117,56 @@
     <g class="languages-stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#00A2FF" />
       <text data-testid="lang-name" x="15" y="10" class="languages-lang-name">
-        Luau 63.60%
+        Luau 66.43%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="languages-stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#3572A5" />
       <text data-testid="lang-name" x="15" y="10" class="languages-lang-name">
-        Python 18.31%
+        Python 16.97%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="languages-stagger" style="animation-delay: 750ms">
       <circle cx="5" cy="6" r="5" fill="#000080" />
       <text data-testid="lang-name" x="15" y="10" class="languages-lang-name">
-        Lua 8.84%
+        Lua 8.11%
       </text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="languages-stagger" style="animation-delay: 900ms">
       <circle cx="5" cy="6" r="5" fill="#f1e05a" />
       <text data-testid="lang-name" x="15" y="10" class="languages-lang-name">
-        JavaScript 5.85%
+        JavaScript 5.36%
       </text>
     </g>
   </g></g><g transform="translate(150, 0)"><g transform="translate(0, 0)">
     <g class="languages-stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#A97BFF" />
       <text data-testid="lang-name" x="15" y="10" class="languages-lang-name">
-        Kotlin 1.26%
+        Kotlin 1.16%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="languages-stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#f34b7d" />
       <text data-testid="lang-name" x="15" y="10" class="languages-lang-name">
-        C++ 0.92%
+        C++ 0.84%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="languages-stagger" style="animation-delay: 750ms">
       <circle cx="5" cy="6" r="5" fill="#DA5B0B" />
       <text data-testid="lang-name" x="15" y="10" class="languages-lang-name">
-        Jupyter Notebook 0.68%
+        Jupyter Notebook 0.62%
       </text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="languages-stagger" style="animation-delay: 900ms">
       <circle cx="5" cy="6" r="5" fill="#198CE7" />
       <text data-testid="lang-name" x="15" y="10" class="languages-lang-name">
-        R 0.56%
+        R 0.51%
       </text>
     </g>
   </g></g>
@@ -177,7 +177,7 @@
         </g>
       </svg><svg width="455.02564102564105" height="190" viewBox="0 0 467 195" fill="none" role="img" aria-labelledby="stats-descId" x="351.33333333333326" y="133">
         <title id="stats-titleId">GitHub Stats, Rank: C+</title>
-        <desc id="stats-descId">Total Stars Earned: 1, Total Commits  (last year) : 189, Total PRs: 7, Total Issues: 2, Contributed to (last year): 5</desc>
+        <desc id="stats-descId">Total Stars Earned: 1, Total Commits  (last year) : 190, Total PRs: 7, Total Issues: 2, Contributed to (last year): 5</desc>
         <style>
           .stats-header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -241,7 +241,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 219.67567919460834;
+        stroke-dashoffset: 219.6070050175161;
       }
     }
   
@@ -313,7 +313,7 @@
     </svg>
   
       <text class="stats-stat stats-bold" x="25" y="12.5">Total Commits (last year):</text>
-      <text class="stats-stat stats-bold" x="219.01" y="12.5" data-testid="commits">189</text>
+      <text class="stats-stat stats-bold" x="219.01" y="12.5" data-testid="commits">190</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stats-stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -383,7 +383,7 @@
                 
                 <g transform="translate(82.5, 48)">
                     <text x="0" y="32" stroke-width="0" text-anchor="middle" fill="#70A5FD" stroke="none" font-family="&quot;Segoe UI&quot;, Ubuntu, sans-serif" font-weight="700" font-size="28px" font-style="normal" style="opacity: 1; ">
-                        723
+                        724
                     </text>
                 </g>
 
@@ -412,7 +412,7 @@
                 
                 <g transform="translate(247.5, 145)">
                     <text x="0" y="21" stroke-width="0" text-anchor="middle" fill="#38BDAE" stroke="none" font-family="&quot;Segoe UI&quot;, Ubuntu, sans-serif" font-weight="400" font-size="12px" font-style="normal" style="opacity: 1; ">
-                        Dec 20 - Dec 21
+                        Dec 20 - Dec 22
                     </text>
                 </g>
 
@@ -429,7 +429,7 @@
                 
                 <g transform="translate(247.5, 48)">
                     <text x="0" y="32" stroke-width="0" text-anchor="middle" fill="#BF91F3" stroke="none" font-family="&quot;Segoe UI&quot;, Ubuntu, sans-serif" font-weight="700" font-size="28px" font-style="normal" style="">
-                        2
+                        3
                     </text>
                 </g>
 
